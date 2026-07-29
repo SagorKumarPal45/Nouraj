@@ -1,0 +1,3 @@
+# Placeholder — drop Lottie JSON files here (leaf-growth, empty-field, etc.).
+# The app uses branded CustomPainter / icon illustrations as fallbacks so it
+# runs without network-hosted Lottie assets.

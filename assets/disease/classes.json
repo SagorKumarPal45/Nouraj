@@ -1,0 +1,22 @@
+[
+  "Rice___Healthy",
+  "Rice___Brown_Spot",
+  "Rice___Leaf_Blast",
+  "Rice___Neck_Blast",
+  "Rice___Bacterial_Blight",
+  "Jute___Healthy",
+  "Jute___Anthracnose",
+  "Jute___Stem_Rot",
+  "Jute___Leaf_Spot",
+  "Corn___Healthy",
+  "Corn___Common_Rust",
+  "Corn___Gray_Leaf_Spot",
+  "Corn___Northern_Leaf_Blight",
+  "Wheat___Healthy",
+  "Wheat___Leaf_Rust",
+  "Wheat___Stem_Rust",
+  "Wheat___Yellow_Rust",
+  "Wheat___Powdery_Mildew",
+  "Wheat___Loose_Smut",
+  "Wheat___Septoria"
+]
