@@ -43,3 +43,5 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+assets/disease/efficientnet_v2_bangladesh.onnx
+nouroj-disease-ondevice.apk
